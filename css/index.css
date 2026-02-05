@@ -1,0 +1,46 @@
+
+/*CSS Reset*/
+
+html,body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Stolzl', sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    position: relative;
+    margin: 0 auto;
+    width: 96%;
+
+    @media screen and (min-width: 992px) {
+        width: 100%;
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 1.15rem;
+    }
+}
+
+
+/*Buttons*/
+
+.btn-primary {
+    background-color: #ffa125;
+    color: #ffffff;
+    padding: 12px 40px;
+    border-radius: 20px;
+    transition: 0.3s ease background-color;
+    cursor: pointer;
+}
+
+.nav-link.btn-primary  {
+    margin-left: 20px;
+}
+
+.btn-primary:hover {
+    background-color: #d87315;
+}

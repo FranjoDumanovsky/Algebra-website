@@ -1,0 +1,284 @@
+.hero-nastavni-plan {
+    background-image: url('../img/nastavni-plan_background.jpg');
+}
+
+.nastavni-plan-container {
+    max-width: 1400px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+.nastavni-plan-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.nastavni-plan-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.nastavni-plan-header-line {
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffa125 0%, #e69244 100%);
+    margin-top: 1rem;
+}
+
+/* Search Section */
+.nastavni-plan-search-section {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.nastavni-plan-search-label {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.75rem;
+}
+
+.nastavni-plan-search-wrapper {
+    position: relative;
+    max-width: 600px;
+}
+
+.nastavni-plan-search-input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.nastavni-plan-search-input:focus {
+    border-color: #ffa125;
+    box-shadow: 0 0 0 3px rgba(255, 161, 37, 0.1);
+}
+
+.nastavni-plan-search-input::placeholder {
+    color: #999;
+}
+
+/* Autocomplete Dropdown */
+.nastavni-plan-suggestions {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border: 2px solid #ffa125;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.nastavni-plan-suggestion-item {
+    padding: 0.875rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.nastavni-plan-suggestion-item:last-child {
+    border-bottom: none;
+}
+
+.nastavni-plan-suggestion-item:hover {
+    background-color: #fff5e6;
+}
+
+/* Table Section */
+.nastavni-plan-table-section {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nastavni-plan-table-wrapper {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+}
+
+.nastavni-plan-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+}
+
+.nastavni-plan-table thead {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+}
+
+.nastavni-plan-table thead th {
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+.nastavni-plan-table thead th:first-child {
+    text-align: left;
+}
+
+.nastavni-plan-table tbody td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid #ddd;
+    background: #ffffff;
+}
+
+.nastavni-plan-table tbody td:first-child {
+    text-align: left;
+    font-weight: 500;
+}
+
+.nastavni-plan-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Footer (Totals) */
+.nastavni-plan-table tfoot {
+    background: #f5f5f5;
+}
+
+.nastavni-plan-table tfoot td {
+    padding: 1rem;
+    text-align: center;
+    font-weight: 700;
+    color: #1a1a1a;
+    border: 1px solid #ddd;
+}
+
+.nastavni-plan-table tfoot td:first-child {
+    text-align: left;
+}
+
+/* Delete Button */
+.nastavni-plan-btn-delete {
+    background: #dc3545;
+    color: #ffffff;
+    border: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nastavni-plan-btn-delete:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nastavni-plan-btn-delete:active {
+    transform: translateY(0);
+}
+
+/* Status Messages */
+.nastavni-plan-status {
+    padding: 0.875rem 1.25rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.nastavni-plan-status.loading {
+    background: #d1ecf1;
+    color: #0c5460;
+    border-left: 4px solid #17a2b8;
+}
+
+.nastavni-plan-status.success {
+    background: #d4edda;
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.nastavni-plan-status.error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+/* Guard (Not Logged In) */
+.nastavni-plan-guard {
+    background: #fff3cd;
+    color: #856404;
+    padding: 1.5rem;
+    border-radius: 6px;
+    border-left: 4px solid #ffc107;
+    text-align: center;
+}
+
+.nastavni-plan-guard a {
+    color: #856404;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.nastavni-plan-guard a:hover {
+    color: #533f03;
+}
+
+/* Empty State */
+.nastavni-plan-empty-state {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: #666;
+}
+
+.nastavni-plan-empty-state p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .nastavni-plan-container {
+        padding: 1rem;
+    }
+
+    .nastavni-plan-header h1 {
+        font-size: 2rem;
+    }
+
+    .nastavni-plan-search-section,
+    .nastavni-plan-table-section {
+        padding: 1.5rem;
+    }
+
+    .nastavni-plan-table {
+        font-size: 0.9rem;
+    }
+
+    .nastavni-plan-table thead th,
+    .nastavni-plan-table tbody td,
+    .nastavni-plan-table tfoot td {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .nastavni-plan-btn-delete {
+        padding: 0.4rem 1rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Hidden Utility */
+[hidden] {
+    display: none !important;
+}
